@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Networking &amp; Distributed Computing</title>
+<meta name="description" content="Personal portfolio of a Computer Science student at XJTLU: socket programming, MapReduce, Hadoop, Apache Spark and network analysis.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-text" data-profile="shortName">Your Name</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#network">Network</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">
+      <span class="theme-icon" aria-hidden="true">◐</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">CSI205TC · Networking and Distributed Computing</p>
+      <h1>
+        Hi, I'm <span class="accent" data-profile="name">Your Name</span>.<br>
+        I build things that talk over networks.
+      </h1>
+      <p class="lede">
+        Final-year Computer Science student at Xi'an Jiaotong-Liverpool University.
+        I work on socket-level streaming, the MapReduce model, Apache Spark pipelines
+        and the packet-level behaviour that decides whether any of it actually works.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See the projects</a>
+        <a class="btn btn-ghost" href="#network">Run the network tests</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Protocols implemented</dt><dd>TCP · UDP</dd></div>
+        <div><dt>Frameworks used</dt><dd>Hadoop · Spark</dd></div>
+        <div><dt>Packets analysed</dt><dd id="pktCount">50 000+</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <h2 class="section-title"><span class="num">01</span> About</h2>
+      <div class="two-col">
+        <div>
+          <p>
+            I'm studying Computer Science at XJTLU (Taicang). Most of what I enjoy sits
+            between two layers of the stack: the application code that decides
+            <em>what</em> goes on the wire, and the transport underneath that decides
+            <em>how</em> it gets there.
+          </p>
+          <p>
+            This site is itself part of that story: it is a static site hosted on
+            GitHub Pages, reachable over HTTPS, and analysed from the command line with
+            <code>ping</code>, <code>nslookup</code>, <code>tracert</code> and Wireshark.
+            The write-up of that analysis lives on the
+            <a href="#network">network page</a> below.
+          </p>
+          <p>
+            Outside coursework I build teaching material and small tools — a WeChat
+            mini program for classroom attendance, a pixel-art cooking game, and a set
+            of scripts that turn course notes into revision cards.
+          </p>
+        </div>
+        <aside class="card fact-card">
+          <h3>At a glance</h3>
+          <ul class="facts">
+            <li><span>Based in</span><strong>Suzhou, China</strong></li>
+            <li><span>Studying</span><strong>BSc Computer Science</strong></li>
+            <li><span>Focus</span><strong>Networks · Distributed systems</strong></li>
+            <li><span>Stack</span><strong>Python · Java · Spark</strong></li>
+          </ul>
+          <a class="btn btn-small" href="https://github.com/" data-profile="githubUrl">GitHub profile</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="skills">
+    <div class="wrap">
+      <h2 class="section-title"><span class="num">02</span> Skills</h2>
+      <div class="grid grid-3">
+        <article class="card skill">
+          <h3>Networking</h3>
+          <p>Socket programming in Python, TCP flow and congestion control, UDP framing,
+             latency and jitter measurement, Wireshark / tshark analysis.</p>
+          <div class="tags"><span>TCP</span><span>UDP</span><span>Wireshark</span><span>tcpdump</span></div>
+        </article>
+        <article class="card skill">
+          <h3>Distributed computing</h3>
+          <p>The MapReduce model implemented from scratch, Hadoop streaming and the Java
+             API, Spark RDD and DataFrame APIs, shuffle behaviour and partitioning.</p>
+          <div class="tags"><span>Hadoop</span><span>Spark</span><span>MapReduce</span><span>HDFS</span></div>
+        </article>
+        <article class="card skill">
+          <h3>Machine learning</h3>
+          <p>Feature pipelines with Spark MLlib, regularised logistic regression, tree
+             ensembles, cross-validated hyper-parameter search and threshold tuning.</p>
+          <div class="tags"><span>MLlib</span><span>scikit-learn</span><span>pandas</span></div>
+        </article>
+        <article class="card skill">
+          <h3>Programming</h3>
+          <p>Python and Java as primary languages, plus enough JavaScript to build this
+             page without a framework or a build step.</p>
+          <div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span></div>
+        </article>
+        <article class="card skill">
+          <h3>Data engineering</h3>
+          <p>Batch pipelines over public corpora, deterministic partitioning, reproducible
+             benchmarks and measurement-driven optimisation.</p>
+          <div class="tags"><span>Parquet</span><span>CSV</span><span>SQL</span></div>
+        </article>
+        <article class="card skill">
+          <h3>Tooling</h3>
+          <p>Git, Linux command line, Windows-native packet capture, reproducible
+             environment setup for Hadoop and Spark.</p>
+          <div class="tags"><span>Git</span><span>Bash</span><span>PowerShell</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <h2 class="section-title"><span class="num">03</span> Projects</h2>
+      <p class="section-lede">Five pieces of coursework, each one a different layer of the same question: how do processes exchange data reliably, and at what cost?</p>
+      <div class="grid grid-2">
+        <article class="card project">
+          <div class="project-head">
+            <span class="chip">Sockets</span>
+            <h3>Video streaming over TCP and UDP</h3>
+          </div>
+          <p>A pair of Python clients and servers that stream a video file with an
+             application-level frame header. Measured throughput, one-way delay, jitter
+             and packet loss for six scenarios, then corroborated the results with a
+             packet capture taken on the physical adapter.</p>
+          <ul class="metrics">
+            <li><strong>1 114 Mbps</strong> TCP over loopback</li>
+            <li><strong>0.29 ms</strong> mean delay, UDP</li>
+            <li><strong>4.1 %</strong> loss under a 5 % drop link</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="chip">MapReduce</span>
+            <h3>A MapReduce engine without a framework</h3>
+          </div>
+          <p>Split, map, combine, partition, shuffle and reduce implemented in pure
+             Python, with a deterministic CRC32 partitioner so that the result never
+             depends on the number of reducers. Sixteen unit tests pin the behaviour.</p>
+          <ul class="metrics">
+            <li><strong>2.1 M</strong> tokens processed</li>
+            <li><strong>78.7 %</strong> shuffle reduction from the combiner</li>
+            <li><strong>16/16</strong> unit tests passing</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="chip">Hadoop vs Spark</span>
+            <h3>Word count, twice</h3>
+          </div>
+          <p>The same job written against the Hadoop MapReduce API and the Spark API,
+             run on identical corpora from 12 MB to 195 MB. Both produce byte-identical
+             counts; the interesting part is where the time goes.</p>
+          <ul class="metrics">
+            <li><strong>43 495</strong> distinct words</li>
+            <li><strong>identical</strong> output from both engines</li>
+            <li><strong>3 sizes</strong> benchmarked</li>
+          </ul>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="chip">MLlib</span>
+            <h3>Income prediction on the Adult dataset</h3>
+          </div>
+          <p>A full Spark MLlib pipeline over 48 842 census records: missing-value
+             handling, one-hot encoding, standardisation, cross-validated logistic
+             regression, random forest and gradient-boosted trees, evaluated with
+             ROC-AUC, PR-AUC and a tuned decision threshold.</p>
+          <ul class="metrics">
+            <li><strong>48 842</strong> records</li>
+            <li><strong>3</strong> models compared</li>
+            <li><strong>ROC / PR</strong> curves and confusion matrices</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="network">
+    <div class="wrap">
+      <h2 class="section-title"><span class="num">04</span> Network</h2>
+      <p class="section-lede">
+        This page is served by GitHub Pages over HTTPS. The panel below reports what
+        the browser can see about the connection; the full command-line analysis
+        (DNS resolution, ICMP round-trip time, traceroute, TLS handshake and packet
+        capture) is in the coursework report.
+      </p>
+      <div class="grid grid-3">
+        <div class="card live">
+          <h3>Connection</h3>
+          <dl class="facts">
+            <li><span>Effective type</span><strong id="netType">—</strong></li>
+            <li><span>Downlink</span><strong id="netDown">—</strong></li>
+            <li><span>Round-trip time</span><strong id="netRtt">—</strong></li>
+          </dl>
+        </div>
+        <div class="card live">
+          <h3>Page load</h3>
+          <dl class="facts">
+            <li><span>DNS</span><strong id="tDns">—</strong></li>
+            <li><span>TCP / TLS</span><strong id="tConn">—</strong></li>
+            <li><span>TTFB</span><strong id="tTtfb">—</strong></li>
+          </dl>
+        </div>
+        <div class="card live">
+          <h3>Protocol</h3>
+          <dl class="facts">
+            <li><span>Scheme</span><strong id="pScheme">—</strong></li>
+            <li><span>Host</span><strong id="pHost">—</strong></li>
+            <li><span>HTTP version</span><strong id="pHttp">—</strong></li>
+          </dl>
+        </div>
+      </div>
+      <div class="card code-card">
+        <h3>Reproduce it</h3>
+        <pre><code>nslookup <span data-profile="domain">username.github.io</span>
+ping    <span data-profile="domain">username.github.io</span>
+tracert <span data-profile="domain">username.github.io</span>
+tshark -i 1 -f "tcp port 443" -Y "tls.handshake.type==1"</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <h2 class="section-title"><span class="num">05</span> Contact</h2>
+      <div class="card contact-card">
+        <p>
+          The fastest way to reach me is by email. I'm also on GitHub, where the source
+          for this page and the coursework projects live.
+        </p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:you@example.com" data-profile="email">you@example.com</a>
+          <a class="btn btn-ghost" href="https://github.com/" data-profile="githubUrl">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> <span data-profile="name">Your Name</span>. Built with hand-written HTML, CSS and JavaScript — no framework, no build step.</p>
+    <p class="muted">Hosted on GitHub Pages · delivered over HTTPS</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
